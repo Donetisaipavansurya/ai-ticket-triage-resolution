@@ -1,0 +1,27 @@
+# Direct dependencies, pinned to the versions the test suite was run against (Python 3.13).
+# PyTorch is pulled in by sentence-transformers. For a much smaller CPU-only install run first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Web / API
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Database
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.11
+pgvector==0.5.1
+
+# AI / RAG
+langchain-core==1.9.6
+langchain-openai==1.8.11
+langchain-text-splitters==1.2.0
+sentence-transformers==6.3.0
+pypdf==7.4.2
+
+# Tests
+pytest==9.2.0
+httpx==0.29.0
